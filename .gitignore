@@ -1,5 +1,8 @@
-# Dependencias y entorno local
+# Dependencias y artefactos compilados (prohibido subir a Git)
 node_modules/
+dist/
+
+# Variables de entorno
 .env
 .env.local
 .env.*.local

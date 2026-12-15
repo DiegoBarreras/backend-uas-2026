@@ -1,10 +1,15 @@
 {
   "name": "backend-uas-2026",
-  "version": "1.0.0",
-  "description": "Actividad 1.5 - Matriz de entornos (Navegador vs Node.js, ESM vs CJS), script de introspección V8 y servidor HTTP nativo (UAS FIM)",
+  "version": "1.1.0",
+  "description": "Repositorio integrador Desarrollo Backend UAS FIM - Matriz de entornos, Streams y CLI ls-clone fuertemente tipado en TypeScript",
   "type": "module",
-  "main": "lab1_server.js",
+  "main": "dist/cli.js",
+  "bin": {
+    "ls-clone": "./dist/cli.js"
+  },
   "scripts": {
+    "build": "tsc",
+    "ls-clone": "node dist/cli.js",
     "check": "node environment-check.js",
     "start": "node lab1_server.js"
   },
@@ -12,5 +17,9 @@
   "license": "ISC",
   "engines": {
     "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.6.3"
   }
 }
