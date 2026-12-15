@@ -1,0 +1,11 @@
+{
+  "name": "semana2-streams",
+  "version": "1.0.0",
+  "description": "Actividad 2.2 - Procesamiento de archivos masivos con Streams, Transform y Pipeline seguro",
+  "type": "module",
+  "scripts": {
+    "generate": "node generar_datos.js",
+    "readfile": "node lectura_bloque.js",
+    "pipeline": "node pipeline_seguro.js"
+  }
+}
