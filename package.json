@@ -1,0 +1,16 @@
+{
+  "name": "backend-uas-2026",
+  "version": "1.0.0",
+  "description": "Actividad 1.5 - Matriz de entornos (Navegador vs Node.js, ESM vs CJS), script de introspección V8 y servidor HTTP nativo (UAS FIM)",
+  "type": "module",
+  "main": "lab1_server.js",
+  "scripts": {
+    "check": "node environment-check.js",
+    "start": "node lab1_server.js"
+  },
+  "author": "Diego Barreras Peña (23122846)",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
